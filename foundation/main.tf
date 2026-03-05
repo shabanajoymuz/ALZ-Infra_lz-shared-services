@@ -1,0 +1,1 @@
+//common foundation activity
